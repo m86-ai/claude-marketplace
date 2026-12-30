@@ -29,17 +29,6 @@
       "tags": ["tasks", "board", "kanban", "markdown", "productivity"]
     },
     {
-      "name": "docs-hub",
-      "source": "./docs-hub",
-      "description": "Centralized Obsidian vault syncing project docs directories — SessionStart hook with timing, launchd scheduler, cross-project search",
-      "version": "0.1.1",
-      "author": {
-        "name": "Rodrigo Garcia"
-      },
-      "category": "productivity",
-      "tags": ["docs", "obsidian", "sync", "documentation", "vault"]
-    },
-    {
       "name": "gemini-peer-review",
       "source": "./gemini-peer-review",
       "description": "Invoke Gemini CLI as a peer reviewer — code review, architecture advice, debugging, and security audits synthesized with Claude's analysis",
