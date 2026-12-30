@@ -21,7 +21,7 @@
       "name": "tasks-board",
       "source": "./tasks-board",
       "description": "Visual task board backed by markdown files — epic directories, task .md files, subtask checkboxes, zero dependencies",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "author": {
         "name": "Rodrigo Garcia"
       },
@@ -32,7 +32,7 @@
       "name": "docs-hub",
       "source": "./docs-hub",
       "description": "Centralized Obsidian vault syncing project docs directories — SessionStart hook with timing, launchd scheduler, cross-project search",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "author": {
         "name": "Rodrigo Garcia"
       },
